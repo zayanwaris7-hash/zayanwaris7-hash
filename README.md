@@ -3,16 +3,22 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;Full-Stack+Developer;Backend+Engineering+Enthusiast;Building+Real-World+Applications;Exploring+AI%2FML+%F0%9F%A4%96" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;Software+Engineer+at+Rishta+Nagar;Full-Stack+Developer;Backend+Engineering+Enthusiast;Building+Real-World+Applications;Exploring+AI%2FML+%F0%9F%A4%96" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<a href="https://github.com/zayanwaris7-hash">
-  <img src="https://img.shields.io/badge/GitHub-Zayan%20Waris-181717?style=for-the-badge&logo=github" />
+<a href="https://github.com/zayanwaris7-hash/zayanwaris7-hash/raw/refs/heads/main/Zayan_Waris_Resume%20(2).pdf">
+  <img src="https://img.shields.io/badge/Download_My_Resume-PDF-2EA44F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Resume" />
 </a>
+
+<br/><br/>
+
 <a href="https://github.com/zayanwaris7-hash">
-  <img src="https://img.shields.io/badge/Open%20Source-Contributor-brightgreen?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/GitHub-Zayan%20Waris-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/zayan-waris-6b31593a9/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 </div>
@@ -21,9 +27,10 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Software Engineering student** passionate about building real-world web applications, scalable backend systems, and exploring Artificial Intelligence & Machine Learning.
+I'm a **Software Engineering student at UET Lahore** and a Full-Stack Developer passionate about building real-world web applications, scalable backend systems, and exploring Artificial Intelligence & Machine Learning.
 
-- 🚀 Building full-stack applications
+- 💼 Software Engineer at **Rishta Nagar**
+- 🚀 Building and contributing to real-world applications
 - 💻 Focused on Backend Engineering & API Development
 - 🌱 Learning System Design, DevOps & AI/ML
 - 🎯 Improving Data Structures & Algorithms
@@ -33,19 +40,19 @@ I'm a **Software Engineering student** passionate about building real-world web 
 
 ## 🛠️ Tech Stack
 
-### Languages
+### Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,cpp,sql" />
+  <img src="https://skillicons.dev/icons?i=js,ts,cpp" />
 </p>
 
-### Frontend
+### Frontend Development
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
 </p>
 
-### Backend
+### Backend Development
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express" />
@@ -65,49 +72,71 @@ I'm a **Software Engineering student** passionate about building real-world web 
 
 ---
 
+## 💼 Professional Experience
+
+### Software Engineer — Rishta Nagar
+
+Contributing to the development of a real-world matrimonial platform as part of a software engineering team.
+
+- Developing and maintaining full-stack application features.
+- Building responsive frontend interfaces using React and Next.js.
+- Developing backend services and REST APIs using NestJS and Node.js.
+- Implementing authentication and authorization workflows.
+- Working on real-time chat functionality using Socket.IO.
+- Contributing to profile management, payment integrations, and admin dashboard functionality.
+- Working with databases, API integrations, and production application workflows.
+
+**Technologies:** React.js, Next.js, TypeScript, NestJS, Node.js, Socket.IO, PostgreSQL, MongoDB, Redis, Docker.
+
+---
+
 ## 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🔹 Acendra
 
-Full-stack platform featuring authentication, backend services, and real-time communication.
+A full-stack university/client platform featuring authentication, real-time communication, backend services, and billing functionality.
 
-**Tech:** TypeScript · NestJS · React · PostgreSQL
+**Technologies:**
+
+TypeScript · NestJS · React · PostgreSQL · Redis · WebRTC
 
 </td>
-<td width="50%">
 
-### 🔹 Rishta Nagar
+<td width="50%" valign="top">
 
-Full-stack matrimonial platform with profiles, authentication, chat, payments, and administration.
+### 🔹 BrowserCodeApp
 
-**Tech:** Next.js · NestJS · TypeScript · Socket.IO
+A browser-based code execution platform featuring isolated execution environments and server-side runtime infrastructure.
+
+**Technologies:**
+
+JavaScript · Node.js · Express.js · Docker
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
-
-### 🔹 BrowserCodeApp
-
-A JavaScript-based project exploring browser functionality and web development.
-
-**Tech:** JavaScript · Web Technologies
-
-</td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🔹 More Projects
 
-Check out my repositories to explore more of my work, experiments, and learning projects.
+Explore my GitHub repositories to discover more projects, experiments, and development work.
 
 <a href="https://github.com/zayanwaris7-hash?tab=repositories">
-  <img src="https://img.shields.io/badge/View_All_Repositories-181717?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/View_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🔹 Open Source & Collaboration
+
+Interested in collaborating, contributing to open-source projects, and building useful software with other developers.
 
 </td>
 </tr>
@@ -117,13 +146,15 @@ Check out my repositories to explore more of my work, experiments, and learning 
 
 ## 📚 Currently Learning
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Backend-Engineering-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/System-Design-purple?style=flat-square" />
-  <img src="https://img.shields.io/badge/DSA-C%2B%2B-orange?style=flat-square" />
-  <img src="https://img.shields.io/badge/Docker-DevOps-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/AI%2FML-Exploring-green?style=flat-square" />
-</p>
+<div align="center">
+
+<img src="https://img.shields.io/badge/Backend-Engineering-blue?style=flat-square" />
+<img src="https://img.shields.io/badge/System-Design-purple?style=flat-square" />
+<img src="https://img.shields.io/badge/DSA-C%2B%2B-orange?style=flat-square" />
+<img src="https://img.shields.io/badge/Docker-DevOps-blue?style=flat-square" />
+<img src="https://img.shields.io/badge/AI%2FML-Exploring-green?style=flat-square" />
+
+</div>
 
 - Advanced Backend Engineering
 - Data Structures & Algorithms in C++
@@ -133,19 +164,19 @@ Check out my repositories to explore more of my work, experiments, and learning 
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=zayanwaris7-hash&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=zayanwaris7-hash&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zayanwaris7-hash&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zayanwaris7-hash&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🔥 GitHub Streak
+## 🔥 GitHub Contribution Streak
 
 <div align="center">
 
@@ -155,11 +186,11 @@ Check out my repositories to explore more of my work, experiments, and learning 
 
 ---
 
-## 🐍 Contribution Snake
+## 🐍 Contribution Snake Animation
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/zayanwaris7-hash/zayanwaris7-hash/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" />
+<img src="https://raw.githubusercontent.com/zayanwaris7-hash/zayanwaris7-hash/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
 
 </div>
 
@@ -170,15 +201,16 @@ Check out my repositories to explore more of my work, experiments, and learning 
 <div align="center">
 
 <a href="https://github.com/zayanwaris7-hash">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<!-- Replace with your actual LinkedIn profile -->
-<a href="https://www.linkedin.com/in/zayan-waris-6b31593a9/" target="_blank">
+<a href="https://www.linkedin.com/in/zayan-waris-6b31593a9/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<!-- Add your portfolio URL when available -->
+<a href="mailto:zayanwaris7@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 </div>
 
@@ -186,7 +218,7 @@ Check out my repositories to explore more of my work, experiments, and learning 
 
 <div align="center">
 
-### 💡 "Always learning, building, and improving."
+### 💡 Always learning, building, and improving.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
 
