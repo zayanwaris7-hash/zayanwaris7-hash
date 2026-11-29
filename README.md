@@ -174,8 +174,8 @@ Check out my repositories to explore more of my work, experiments, and learning 
 </a>
 
 <!-- Replace with your actual LinkedIn profile -->
-<a href="www.linkedin.com/in/zayan-waris-6b31593a9">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://www.linkedin.com/in/zayan-waris-6b31593a9/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <!-- Add your portfolio URL when available -->
