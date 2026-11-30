@@ -8,6 +8,10 @@
 
 <br/>
 
+<a href="https://zayanverse-ashy.vercel.app/">
+  <img src="https://img.shields.io/badge/Explore_My_Portfolio-ZZAYANVERSE-a58e70?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit My Portfolio" />
+</a>
+
 <a href="https://github.com/zayanwaris7-hash/zayanwaris7-hash/raw/refs/heads/main/Zayan_Waris_Resume%20(2).pdf">
   <img src="https://img.shields.io/badge/Download_My_Resume-PDF-2EA44F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Resume" />
 </a>
@@ -199,6 +203,10 @@ Interested in collaborating, contributing to open-source projects, and building 
 ## 🤝 Connect With Me
 
 <div align="center">
+
+<a href="https://zayanverse-ashy.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit_ZZAYANVERSE-a58e70?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
 
 <a href="https://github.com/zayanwaris7-hash">
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
